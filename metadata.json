@@ -1,0 +1,7 @@
+{
+  "name": "Aura Culinary - Premium Restaurant Platform",
+  "description": "A high-end, professional restaurant website featuring a modern menu, user authentication, and a clean minimalist design inspired by the 'Aura' brand.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
